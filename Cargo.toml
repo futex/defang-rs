@@ -1,0 +1,12 @@
+[package]
+name = "defang"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+regex = "1.10"
+url = "2.5"
+# For TLD extraction, we can use psl.
+psl = "2"
+arboard = "3.3"
