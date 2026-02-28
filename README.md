@@ -2,7 +2,7 @@
 
 > Defangs and refangs malicious IOCs
 
-`defang-rs` is a Rust port of the [original Go project](https://github.com/jakewarren/defang) by Jake Warren. It provides identical functionality for defanging and refanging URLs, IPs, and email addresses, with full CLI parity.
+`defang-rs` is a Gemini vibe coded Rust port of the [original Go project](https://github.com/jakewarren/defang) by Jake Warren. It provides identical functionality for defanging and refanging URLs, IPs, and email addresses, with full CLI parity.
 
 ## Features
 
